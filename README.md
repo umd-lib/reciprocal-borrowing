@@ -256,7 +256,7 @@ ENVIRONMENT_BANNER=Example Banner Environment
 ## License
 
 See the [LICENSE](LICENSE.md) file for license rights and limitations
-(Apache 2.0).
+(BSD-3-Clause-Clear).
 
 ---
 [btaa]: https://www.btaa.org/
